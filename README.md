@@ -12,6 +12,12 @@ Relative page and asset links work under the project path and on the custom
 domain configured in `CNAME`. The site uses plain HTML/CSS and an SVG brand mark, without a build
 step, external fonts, analytics or a JavaScript framework.
 
+Search engines can discover the public pages through `sitemap.xml`, advertised
+in `robots.txt`. Keep the sitemap URLs in sync when adding or removing public
+pages; use absolute HTTPS URLs on the custom domain. Submit
+`https://redraincast.redrain.ccwu.cc/sitemap.xml` in Google Search Console under
+the `redrain.ccwu.cc` domain property after verifying the deployed file is reachable.
+
 RedrainCast for Windows is available exclusively through Microsoft Store. The separate
 public [RedrainCast-Android repository](https://github.com/arisewanggithub/RedrainCast-Android/releases)
 hosts new Android APKs and release materials alongside its source.

@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://redraincast.redrain.ccwu.cc/sitemap.xml
