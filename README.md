@@ -17,6 +17,11 @@ in `robots.txt`. Keep the sitemap URLs in sync when adding or removing public
 pages; use absolute HTTPS URLs on the custom domain. Submit
 `https://redraincast.redrain.ccwu.cc/sitemap.xml` in Google Search Console under
 the `redrain.ccwu.cc` domain property after verifying the deployed file is reachable.
+Each public page declares its matching sitemap URL as canonical, so search
+engines can prefer the custom-domain URL over alternate `index.html` paths.
+If a sitemap remains unread despite a successful live URL inspection, request
+indexing of the homepage. Sitemap submission and canonical URLs are hints to
+Google, not guarantees of crawling or indexing.
 
 RedrainCast for Windows is available exclusively through Microsoft Store. The separate
 public [RedrainCast-Android repository](https://github.com/arisewanggithub/RedrainCast-Android/releases)
